@@ -1,0 +1,15 @@
+{
+  "name": "Cap. — Gestion de tâches",
+  "short_name": "Cap.",
+  "description": "Le point. Le cap. C'est fait. Tâches Pro & Perso, chiffrées dans votre GitHub.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F4F3EE",
+  "theme_color": "#3D4FD8",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
